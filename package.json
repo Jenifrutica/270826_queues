@@ -1,0 +1,29 @@
+{
+  "name": "270826_queues",
+  "version": "1.0.0",
+  "description": "Queue data structure studies implemented in TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "npm --prefix web run dev",
+    "test": "tsc && node --test dist/test/transplant-manager.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jenifrutica/270826_queues.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jenifrutica/270826_queues/issues"
+  },
+  "homepage": "https://github.com/Jenifrutica/270826_queues#readme",
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "typescript": "^7.0.2"
+  }
+}
